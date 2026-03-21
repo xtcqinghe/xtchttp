@@ -25,7 +25,7 @@ def main():
     # 第二步：请求
     try:
         response = watch.post(
-            "https://watch.okii.com/watchfriend/watchinfi/int4Boolean",
+            "https://watch.okii.com/watchfriend/watchinfo/int4Boolean",
             {"watchId": watch.watchId}
         )
         response_json = json.loads(response)
