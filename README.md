@@ -6,11 +6,8 @@
 
 ## 1. 安装
 
->复制库到项目目录
-
-依赖  
 ```
-pip install requests cryptography
+pip install xtchttp
 ```
 
 ---
